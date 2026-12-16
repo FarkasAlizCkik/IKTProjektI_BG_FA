@@ -6,4 +6,5 @@ while i<n-1 and t[i]!=t[i+1]:
     i+=1
 if i<n-1:
     print(f"Az {i + 1}. mérési ponton már fennsíkon vagyunk.")
-    zöldalma
+
+print("B) feladat")
